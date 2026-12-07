@@ -21803,5 +21803,15 @@
     "sets": 1,
     "rir": null,
     "volume": 300
+  },
+  {
+    "date": "2026-12-07",
+    "ts": 1796632961670,
+    "exercise": "ラッドプル",
+    "kg": 35,
+    "reps": 10,
+    "sets": 1,
+    "rir": null,
+    "volume": 350
   }
 ]
