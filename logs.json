@@ -22263,5 +22263,15 @@
     "sets": 1,
     "rir": null,
     "volume": 300
+  },
+  {
+    "date": "2026-12-15",
+    "ts": 1797291464168,
+    "exercise": "ベンチプレス",
+    "kg": 50,
+    "reps": 6,
+    "sets": 1,
+    "rir": null,
+    "volume": 300
   }
 ]
