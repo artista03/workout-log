@@ -22443,5 +22443,15 @@
     "sets": 1,
     "rir": null,
     "volume": 144
+  },
+  {
+    "date": "2026-12-18",
+    "ts": 1797569624315,
+    "exercise": "自重スクワット",
+    "kg": 40,
+    "reps": 20,
+    "sets": 1,
+    "rir": null,
+    "volume": 800
   }
 ]
