@@ -22673,5 +22673,15 @@
     "sets": 1,
     "rir": null,
     "volume": 700
+  },
+  {
+    "date": "2026-12-23",
+    "ts": 1797991273140,
+    "exercise": "ローロー",
+    "kg": 70,
+    "reps": 5,
+    "sets": 1,
+    "rir": null,
+    "volume": 350
   }
 ]
